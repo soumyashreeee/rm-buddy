@@ -1,0 +1,49 @@
+{
+  "customer_id": "C-002",
+  "rm_id": "RM-01",
+  "as_of": "20-Dec-2026 08:00 IST",
+  "call_type": "SERVICE_FIX",
+  "retention_score": 20,
+  "talking_points": [
+    {
+      "text": "Open ticket aged 12 days. Start with the service fix. Card spend is down 38%.",
+      "evidence_ids": [
+        "EV-TICKET-C-002-AGE",
+        "EV-TICKET-C-002-AGE-TEXT",
+        "EV-TICKET-C-002-WEIGHT",
+        "EV-TICKET-C-002-NOTE",
+        "EV-SPEND-C-002-CARD-DROP-PCT",
+        "EV-SPEND-C-002-CARD-OLD",
+        "EV-SPEND-C-002-CARD-NEW"
+      ]
+    }
+  ],
+  "offer_ranking": [
+    {
+      "product_code": "SPX_TRAVEL_CC",
+      "rank": 1,
+      "status": "HELD",
+      "hold_reason": "open complaint",
+      "why": "Held because a complaint is open."
+    }
+  ],
+  "likely_objections": [
+    {
+      "objection": "I am busy right now.",
+      "suggested_response": "Offer a short callback and stay with the service point first.",
+      "evidence_ids": [
+        "EV-SCORE-C-002"
+      ]
+    }
+  ],
+  "do_not_say": [
+    "do not invent a number",
+    "do not contact the customer from this brief",
+    "do not pitch while a complaint is open"
+  ],
+  "flags": [
+    "OPEN_COMPLAINT",
+    "OFFER_HELD"
+  ],
+  "approval_status": "pending"
+}

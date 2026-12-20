@@ -1,0 +1,40 @@
+txn_id,customer_id,posted_at,amount_paise,direction,channel,category,counterparty,product_id
+T-0001,C-001,28-Sep-2026 09:15 IST,8500000,credit,salary,salary,SPX Bank,H-001-SAV
+T-0002,C-001,28-Oct-2026 09:15 IST,8500000,credit,salary,salary,SPX Bank,H-001-SAV
+T-0003,C-001,28-Nov-2026 09:15 IST,8500000,credit,salary,salary,SPX Bank,H-001-SAV
+T-0004,C-001,05-Nov-2026 11:00 IST,-2500000,debit,neft,transfer_out,Rival Bank A,H-001-SAV
+T-0005,C-001,12-Nov-2026 11:00 IST,-2500000,debit,neft,transfer_out,Rival Bank A,H-001-SAV
+T-0006,C-001,19-Nov-2026 11:00 IST,-2500000,debit,neft,transfer_out,Rival Bank A,H-001-SAV
+T-0007,C-001,26-Nov-2026 11:00 IST,-2500000,debit,neft,transfer_out,Rival Bank A,H-001-SAV
+T-0008,C-001,04-Dec-2026 18:20 IST,-120000,debit,upi,other,Metro Mart,H-001-SAV
+T-0009,C-001,08-Oct-2026 13:00 IST,-80000,debit,card,card_spend,City Fuel,H-001-DEB
+T-0010,C-002,30-Sep-2026 09:10 IST,12000000,credit,salary,salary,SPX Bank,H-002-SAV
+T-0011,C-002,30-Oct-2026 09:10 IST,12000000,credit,salary,salary,SPX Bank,H-002-SAV
+T-0012,C-002,28-Nov-2026 09:10 IST,12000000,credit,salary,salary,SPX Bank,H-002-SAV
+T-0013,C-002,05-Dec-2026 09:10 IST,12000000,credit,salary,salary,SPX Bank,H-002-SAV
+T-0014,C-002,25-Sep-2026 16:00 IST,-2000000,debit,card,card_spend,Metro Mart,H-002-DEB
+T-0015,C-002,06-Oct-2026 16:00 IST,-2000000,debit,card,card_spend,City Fuel,H-002-DEB
+T-0016,C-002,15-Oct-2026 16:00 IST,-1000000,debit,card,card_spend,Lakeview Cafe,H-002-DEB
+T-0017,C-002,10-Oct-2026 12:00 IST,-800000,debit,card,travel,Skyline Air,H-002-DEB
+T-0018,C-002,24-Nov-2026 16:00 IST,-1200000,debit,card,card_spend,Metro Mart,H-002-DEB
+T-0019,C-002,03-Dec-2026 16:00 IST,-1000000,debit,card,card_spend,City Fuel,H-002-DEB
+T-0020,C-002,12-Dec-2026 16:00 IST,-900000,debit,card,card_spend,Lakeview Cafe,H-002-DEB
+T-0021,C-002,08-Dec-2026 12:00 IST,-1200000,debit,card,travel,Skyline Air,H-002-DEB
+T-0022,C-002,14-Dec-2026 12:00 IST,-1000000,debit,card,travel,Harbour Stay,H-002-DEB
+T-0023,C-002,02-Nov-2026 12:00 IST,-1200000,debit,card,travel,Skyline Air,H-002-DEB
+T-0024,C-002,08-Nov-2026 16:00 IST,-1500000,debit,card,card_spend,Metro Mart,H-002-DEB
+T-0025,C-003,29-Sep-2026 09:00 IST,9000000,credit,salary,salary,SPX Bank,H-003-SAV
+T-0026,C-003,29-Oct-2026 09:00 IST,9000000,credit,salary,salary,SPX Bank,H-003-SAV
+T-0027,C-003,27-Nov-2026 09:00 IST,9000000,credit,salary,salary,SPX Bank,H-003-SAV
+T-0028,C-003,08-Dec-2026 09:00 IST,9000000,credit,salary,salary,SPX Bank,H-003-SAV
+T-0029,C-003,22-Oct-2026 14:00 IST,-1500000,debit,card,travel,Skyline Air,H-003-DEB
+T-0030,C-003,02-Dec-2026 14:00 IST,-2500000,debit,card,travel,Skyline Air,H-003-DEB
+T-0031,C-003,11-Dec-2026 14:00 IST,-2000000,debit,card,travel,Harbour Stay,H-003-DEB
+T-0032,C-003,18-Nov-2026 11:00 IST,-60000,debit,upi,other,City Fuel,H-003-SAV
+T-0033,C-004,03-Oct-2026 10:00 IST,-45000,debit,upi,other,Metro Mart,H-004-SAV
+T-0034,C-004,09-Nov-2026 10:00 IST,-30000,debit,upi,other,City Fuel,H-004-SAV
+T-0035,C-005,28-Sep-2026 09:30 IST,8000000,credit,salary,salary,SPX Bank,H-005-SAV
+T-0036,C-005,28-Oct-2026 09:30 IST,8000000,credit,salary,salary,SPX Bank,H-005-SAV
+T-0037,C-005,28-Nov-2026 09:30 IST,8000000,credit,salary,salary,SPX Bank,H-005-SAV
+T-0038,C-005,06-Dec-2026 09:30 IST,8000000,credit,salary,salary,SPX Bank,H-005-SAV
+T-0039,C-005,09-Dec-2026 17:00 IST,-75000,debit,card,card_spend,Lakeview Cafe,H-005-DEB

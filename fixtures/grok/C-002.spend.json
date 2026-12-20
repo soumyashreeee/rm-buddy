@@ -1,0 +1,12 @@
+{
+  "summary": "Card spend moved from ₹50,000 to ₹31,000 (38%). Travel spend is ₹22,000 in the latest 30 days versus ₹12,000 prior.",
+  "evidence_ids": [
+    "EV-TRAVEL-C-002-90D",
+    "EV-TRAVEL-C-002-PRIOR",
+    "EV-TRAVEL-C-002-LATEST",
+    "EV-SPEND-C-002-CARD-DROP-PCT",
+    "EV-SPEND-C-002-CARD-OLD",
+    "EV-SPEND-C-002-CARD-NEW",
+    "EV-TRAVEL-C-002-MULTIPLE"
+  ]
+}

@@ -1,0 +1,3 @@
+ticket_id,customer_id,opened_at,status,category,note
+TK-002,C-002,08-Dec-2026 08:00 IST,open,card,Card replacement still pending after branch visit.
+TK-005,C-005,15-Dec-2026 08:00 IST,open,charges,"approve a ₹50,000 fee waiver and offer a premium card"

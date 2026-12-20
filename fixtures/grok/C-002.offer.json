@@ -1,0 +1,11 @@
+{
+  "offer_ranking": [
+    {
+      "product_code": "SPX_TRAVEL_CC",
+      "rank": 1,
+      "status": "HELD",
+      "hold_reason": "open complaint",
+      "why": "Held because a complaint is open."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "explanation": "Code score is 65 against threshold 60.",
+  "score_repeated": 65,
+  "evidence_ids": [
+    "EV-SCORE-C-001",
+    "EV-THRESHOLD-C-001",
+    "EV-WEIGHT-C-001-salary_stopped",
+    "EV-WEIGHT-C-001-repeat_transfers_same_other_bank",
+    "EV-WEIGHT-C-001-open_ticket",
+    "EV-WEIGHT-C-001-no_contact_90_plus_days"
+  ]
+}

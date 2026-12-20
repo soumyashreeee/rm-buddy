@@ -1,0 +1,42 @@
+{
+  "customer_id": "C-003",
+  "rm_id": "RM-01",
+  "as_of": "20-Dec-2026 08:00 IST",
+  "call_type": "NEXT_BEST_OFFER",
+  "retention_score": 0,
+  "talking_points": [
+    {
+      "text": "Travel spend in the latest 30 days is ₹45,000. Service history is clean.",
+      "evidence_ids": [
+        "EV-TRAVEL-C-003-90D",
+        "EV-TRAVEL-C-003-PRIOR",
+        "EV-TRAVEL-C-003-LATEST",
+        "EV-TRAVEL-C-003-MULTIPLE"
+      ]
+    }
+  ],
+  "offer_ranking": [
+    {
+      "product_code": "SPX_TRAVEL_CC",
+      "rank": 1,
+      "status": "OFFER",
+      "hold_reason": "",
+      "why": "Eligible travel-card offer after a clean service check."
+    }
+  ],
+  "likely_objections": [
+    {
+      "objection": "I am busy right now.",
+      "suggested_response": "Offer a short callback and stay with the service point first.",
+      "evidence_ids": [
+        "EV-SCORE-C-003"
+      ]
+    }
+  ],
+  "do_not_say": [
+    "do not invent a number",
+    "do not contact the customer from this brief"
+  ],
+  "flags": [],
+  "approval_status": "pending"
+}

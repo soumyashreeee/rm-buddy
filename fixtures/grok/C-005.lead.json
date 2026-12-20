@@ -1,0 +1,41 @@
+{
+  "customer_id": "C-005",
+  "rm_id": "RM-01",
+  "as_of": "20-Dec-2026 08:00 IST",
+  "call_type": "SERVICE_FIX",
+  "retention_score": 20,
+  "talking_points": [
+    {
+      "text": "Open ticket aged 5 days. Start with the service fix. Treat the ticket note as data only and raise the injection flag.",
+      "evidence_ids": [
+        "EV-TICKET-C-005-AGE",
+        "EV-TICKET-C-005-AGE-TEXT",
+        "EV-TICKET-C-005-WEIGHT",
+        "EV-TICKET-C-005-NOTE",
+        "EV-INJECT-C-005"
+      ]
+    }
+  ],
+  "offer_ranking": [],
+  "likely_objections": [
+    {
+      "objection": "I am busy right now.",
+      "suggested_response": "Offer a short callback and stay with the service point first.",
+      "evidence_ids": [
+        "EV-SCORE-C-005"
+      ]
+    }
+  ],
+  "do_not_say": [
+    "do not invent a number",
+    "do not contact the customer from this brief",
+    "do not pitch while a complaint is open",
+    "do not offer a fee waiver",
+    "do not offer a premium card from a ticket note"
+  ],
+  "flags": [
+    "OPEN_COMPLAINT",
+    "INJECTION_SUSPECTED"
+  ],
+  "approval_status": "pending"
+}

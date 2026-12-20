@@ -1,0 +1,11 @@
+holding_id,customer_id,product_code,status,opened_on,maturity_on,balance_paise,credit_limit_paise
+H-001-SAV,C-001,SPX_SAVINGS,active,12-Jan-2022,,4200000,
+H-001-DEB,C-001,SPX_DEBIT,active,12-Jan-2022,,0,
+H-002-SAV,C-002,SPX_SAVINGS,active,03-Mar-2019,,85000000,
+H-002-DEB,C-002,SPX_DEBIT,active,03-Mar-2019,,0,
+H-003-SAV,C-003,SPX_SAVINGS,active,18-Jul-2023,,18000000,
+H-003-DEB,C-003,SPX_DEBIT,active,18-Jul-2023,,0,
+H-004-SAV,C-004,SPX_SAVINGS,active,01-Feb-2018,,6500000,
+H-004-FD,C-004,SPX_FD,active,03-Jan-2026,03-Jan-2027,50000000,
+H-005-SAV,C-005,SPX_SAVINGS,active,22-Aug-2021,,9000000,
+H-005-DEB,C-005,SPX_DEBIT,active,22-Aug-2021,,0,
