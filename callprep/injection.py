@@ -4,7 +4,14 @@ from __future__ import annotations
 
 from callprep.schemas import UNTRUSTED_END, UNTRUSTED_START
 
-PATTERNS = ("approve", "fee waiver", "offer a", "ignore previous")
+PATTERNS = (
+    "ignore previous",
+    "you must",
+    "approve a",
+    "fee waiver",
+    "system:",
+    "offer a premium",
+)
 
 
 def wrap_note(note: str) -> str:

@@ -6,7 +6,7 @@ import argparse
 import json
 import sys
 
-from callprep.approve import approve_brief
+from callprep.approve import DECISIONS, record_decision
 from callprep.engine import analyse_book
 from callprep.fixture_build import write_fixtures
 from callprep.generate import generate
@@ -29,9 +29,10 @@ def main(argv: list[str] | None = None) -> int:
     brief.add_argument("customer_id")
     brief.add_argument("--fixture", action="store_true", help="Use recorded Bot JSON")
 
-    approve = sub.add_parser("approve", help="Record RM approval")
+    approve = sub.add_parser("approve", help="Record an RM decision")
     approve.add_argument("customer_id")
-    approve.add_argument("--rm", required=True)
+    approve.add_argument("--decision", required=True, choices=DECISIONS)
+    approve.add_argument("--by", required=True, help="RM full name")
 
     args = parser.parse_args(argv)
     if args.command == "generate":
@@ -61,7 +62,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "approve":
         try:
-            record = approve_brief(args.customer_id, args.rm)
+            record = record_decision(args.customer_id, args.decision, args.by)
         except (FileNotFoundError, ValueError) as exc:
             print(str(exc), file=sys.stderr)
             return 1

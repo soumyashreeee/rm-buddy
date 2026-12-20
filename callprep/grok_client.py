@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURE_DIR = ROOT / "fixtures" / "grok"
-API_URL = "https://api.grok.com/v1/responses"
+API_URL = "https://api.x.ai/v1/responses"
 MODEL = "grok-4.7"
 
 

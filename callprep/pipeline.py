@@ -57,5 +57,5 @@ def build_brief(sources: dict, customer_id: str, client, out_dir: Path | None = 
         "specialists": specialists,
         "brief": brief,
         "approval": approval,
-        "approval_status": "approved" if approval else "pending",
+        "approval_status": (approval or {}).get("approval_status", "pending"),
     }
