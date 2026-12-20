@@ -1,0 +1,7 @@
+product_code,product_name,min_age_years,min_monthly_income_paise,requires_salaried,requires_kyc_current,forbids_existing_credit_card,min_travel_spend_90d_paise,offerable
+SPX_SAVINGS,SPX Savings,18,0,false,true,false,0,false
+SPX_DEBIT,SPX Debit Card,18,0,false,true,false,0,false
+SPX_FD,SPX Fixed Deposit,18,0,false,true,false,0,false
+SPX_REWARDS_CC,SPX Rewards Credit Card,21,4000000,false,true,true,0,false
+SPX_TRAVEL_CC,SPX Travel Credit Card,21,5000000,true,true,true,4000000,true
+SPX_PREMIUM_CC,SPX Premium Credit Card,21,15000000,true,true,true,0,true

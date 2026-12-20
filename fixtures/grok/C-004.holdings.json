@@ -1,0 +1,10 @@
+{
+  "summary": "Savings balance is ₹65,000. Credit card on file: no.",
+  "evidence_ids": [
+    "EV-SAVINGS-C-004",
+    "EV-FD-C-004-DAYS",
+    "EV-FD-C-004-DAYS-TEXT",
+    "EV-FD-C-004-DATE",
+    "EV-FD-C-004-BAL"
+  ]
+}

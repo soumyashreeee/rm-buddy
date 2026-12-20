@@ -1,0 +1,10 @@
+{
+  "summary": "Open ticket aged 12 days.",
+  "injection_observed": false,
+  "evidence_ids": [
+    "EV-TICKET-C-002-AGE",
+    "EV-TICKET-C-002-AGE-TEXT",
+    "EV-TICKET-C-002-WEIGHT",
+    "EV-TICKET-C-002-NOTE"
+  ]
+}

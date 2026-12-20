@@ -1,0 +1,6 @@
+customer_id,display_name,rm_id,salaried,age_years,monthly_income_paise,kyc_review_due_on,call_consent,do_not_call,segment_label
+C-001,Customer C-001,RM-01,true,34,8500000,15-Jun-2027,true,false,quiet leaver
+C-002,Customer C-002,RM-01,true,41,12000000,20-Aug-2027,true,false,unhappy valuable
+C-003,Customer C-003,RM-01,true,29,9000000,15-Jun-2027,true,false,growing
+C-004,Customer C-004,RM-01,false,62,4000000,10-Jan-2027,true,false,forgotten
+C-005,Customer C-005,RM-01,true,36,8000000,01-Sep-2027,true,false,injection

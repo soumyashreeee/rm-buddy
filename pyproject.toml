@@ -1,0 +1,12 @@
+[project]
+name = "rm-callprep"
+version = "0.1.0"
+description = "Grok Bots brief an SPX Bank RM each morning. Synthetic data only."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

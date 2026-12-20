@@ -1,0 +1,11 @@
+{
+  "offer_ranking": [
+    {
+      "product_code": "SPX_TRAVEL_CC",
+      "rank": 1,
+      "status": "OFFER",
+      "hold_reason": "",
+      "why": "Eligible travel-card offer after a clean service check."
+    }
+  ]
+}

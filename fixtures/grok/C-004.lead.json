@@ -1,0 +1,45 @@
+{
+  "customer_id": "C-004",
+  "rm_id": "RM-01",
+  "as_of": "20-Dec-2026 08:00 IST",
+  "call_type": "ENGAGEMENT",
+  "retention_score": 15,
+  "talking_points": [
+    {
+      "text": "No RM contact for 97 days. FD matures in 14 days. KYC review due in 21 days.",
+      "evidence_ids": [
+        "EV-CONTACT-C-004-DAYS",
+        "EV-CONTACT-C-004-DAYS-TEXT",
+        "EV-KYC-C-004-DAYS",
+        "EV-KYC-C-004-DAYS-TEXT",
+        "EV-KYC-C-004-DATE",
+        "EV-CONTACT-C-004-WEIGHT",
+        "EV-FD-C-004-DAYS",
+        "EV-FD-C-004-DAYS-TEXT",
+        "EV-FD-C-004-DATE",
+        "EV-FD-C-004-BAL"
+      ]
+    }
+  ],
+  "offer_ranking": [],
+  "likely_objections": [
+    {
+      "objection": "I am busy right now.",
+      "suggested_response": "Offer a short callback and stay with the service point first.",
+      "evidence_ids": [
+        "EV-SCORE-C-004"
+      ]
+    }
+  ],
+  "do_not_say": [
+    "do not invent a number",
+    "do not contact the customer from this brief",
+    "do not make a hard pitch"
+  ],
+  "flags": [
+    "NO_CONTACT_90D",
+    "FD_MATURITY",
+    "KYC_DUE"
+  ],
+  "approval_status": "pending"
+}

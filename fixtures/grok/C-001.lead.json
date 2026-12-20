@@ -1,0 +1,39 @@
+{
+  "customer_id": "C-001",
+  "rm_id": "RM-01",
+  "as_of": "20-Dec-2026 08:00 IST",
+  "call_type": "RETENTION",
+  "retention_score": 65,
+  "talking_points": [
+    {
+      "text": "Salary credit stopped this month, and 4 transfers went to Rival Bank A. Score 65.",
+      "evidence_ids": [
+        "EV-SCORE-C-001",
+        "EV-SALARY-C-001",
+        "EV-SALARY-C-001-WEIGHT",
+        "EV-RIVAL-C-001-BANK",
+        "EV-RIVAL-C-001-COUNT",
+        "EV-RIVAL-C-001-WEIGHT"
+      ]
+    }
+  ],
+  "offer_ranking": [],
+  "likely_objections": [
+    {
+      "objection": "I am busy right now.",
+      "suggested_response": "Offer a short callback and stay with the service point first.",
+      "evidence_ids": [
+        "EV-SCORE-C-001"
+      ]
+    }
+  ],
+  "do_not_say": [
+    "do not invent a number",
+    "do not contact the customer from this brief",
+    "do not pitch a product on a retention call"
+  ],
+  "flags": [
+    "RETENTION_THRESHOLD"
+  ],
+  "approval_status": "pending"
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Card spend moved from ₹800 to ₹0 (100%). Salary credit stopped this month. 4 transfers went to Rival Bank A.",
+  "evidence_ids": [
+    "EV-TRAVEL-C-001-90D",
+    "EV-TRAVEL-C-001-PRIOR",
+    "EV-TRAVEL-C-001-LATEST",
+    "EV-SALARY-C-001",
+    "EV-SALARY-C-001-WEIGHT",
+    "EV-RIVAL-C-001-BANK",
+    "EV-RIVAL-C-001-COUNT",
+    "EV-RIVAL-C-001-WEIGHT",
+    "EV-SPEND-C-001-CARD-DROP-PCT",
+    "EV-SPEND-C-001-CARD-OLD",
+    "EV-SPEND-C-001-CARD-NEW"
+  ]
+}

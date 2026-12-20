@@ -1,0 +1,9 @@
+{
+  "threshold": 60,
+  "weights": {
+    "salary_stopped": 40,
+    "repeat_transfers_same_other_bank": 25,
+    "open_ticket": 20,
+    "no_contact_90_plus_days": 15
+  }
+}

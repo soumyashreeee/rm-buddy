@@ -1,0 +1,8 @@
+{
+  "contact_frequency_cap": 2,
+  "contact_frequency_window_days": 7,
+  "fd_maturity_horizon_days": 30,
+  "kyc_due_horizon_days": 30,
+  "no_contact_days": 90,
+  "repeat_transfer_min_count": 3
+}
